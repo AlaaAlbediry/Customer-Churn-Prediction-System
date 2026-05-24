@@ -28,7 +28,7 @@ An end-to-end Machine Learning project developed in Python to predict whether a 
 ## 💻 How to Run the Project
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone  https://github.com/AlaaAlbediry/Customer-Churn-Prediction-System
    ```
 2. Install dependencies:
    ```bash
